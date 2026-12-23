@@ -8,12 +8,12 @@ Python과 FastAPI로 AI 모델을 웹 서비스에 연결합니다.
 
 ### 주요 프로젝트
 
-| 프로젝트 | 직접 구현한 부분 |
+| 프로젝트 | 프로젝트 소개 |
 | :--- | :--- |
-| [**Orbit**](https://github.com/Songjeongkeun/project-workflow-agent) | LangGraph로 여섯 에이전트의 실행 순서와 승인 절차를 구현했습니다. |
-| [**너의 악성코드가 보여**](https://github.com/Songjeongkeun/midterm-project) | 두 모델의 판단이 다르면 분석 화면에 ‘판정 충돌’로 표시했습니다. |
-| [**Pingu Ball**](https://github.com/Songjeongkeun/Pygame-Pingu-Ball-/tree/main/experiments/tutorial_1_5) | 게임 엔진을 만들고 다섯 맵에서 A2C와 PPO의 성공률을 비교했습니다. |
-| [**ROUTA**](https://github.com/Songjeongkeun/routa) | 영업시간과 식사 시간을 반영해 서울 여행 경로를 계산했습니다. |
+| [**Orbit**](https://github.com/Songjeongkeun/project-workflow-agent) | 여섯 개의 AI 에이전트가 기획부터 배포까지 개발 과정을 자동화하는 서비스 |
+| [**너의 악성코드가 보여**](https://github.com/Songjeongkeun/midterm-project) | Windows 실행 파일을 정적 분석해 악성 의심 여부와 유형을 알려주는 웹 서비스 |
+| [**Pingu Ball**](https://github.com/Songjeongkeun/Pygame-Pingu-Ball-/tree/main/experiments/tutorial_1_5) | 공을 이글루까지 옮기는 플랫폼 게임과 A2C·PPO 강화학습 비교 실험 |
+| [**ROUTA**](https://github.com/Songjeongkeun/routa) | 영업시간과 식사 시간을 고려해 서울 하루 여행 코스를 추천하는 웹 서비스 |
 
 ### 주로 쓰는 기술
 
